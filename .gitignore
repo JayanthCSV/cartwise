@@ -1,0 +1,14 @@
+node_modules/
+dist/
+data/
+.env*
+*.sqlite*
+*.db*
+*.csv
+*.pdf
+*.jpg
+*.jpeg
+*.png
+Cartwise.json
+*.log
+.DS_Store
